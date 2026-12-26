@@ -1,0 +1,3 @@
+C:/Users/user/CLionProjects/Task-9_1/cmake-build-debug/CMakeFiles/Task_9_1.dir
+C:/Users/user/CLionProjects/Task-9_1/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/user/CLionProjects/Task-9_1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
